@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import { ArrowRight, Code, Palette, Sparkles } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import Stats from '../components/Stats'
-import amanImage from '../assets/aman.jpg'
+import amanImage from '../assets/Aman.jpg'
 
 /**
  * The Home component is the landing page of the website. It displays a hero section with the developer's name, a brief description, and a call-to-action button to explore their featured work. The right side of the hero section displays a floating profile image along with orbiting rings and floating icons. Below the hero section is a featured work section that displays three projects with their respective images, titles, and descriptions.
